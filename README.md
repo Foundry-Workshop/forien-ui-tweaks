@@ -20,15 +20,18 @@ The following features are disabled by default and can be enabled in the `Config
 - **Default Sidebar Tab**: choose which tab should be opened when you log in. You can go straight to playlists!
 - **Collapsible Hotbar**: allows you to collapse and expand hotbar at will
 - **Hotbar Starts Collapsed**: makes it so Hotbar starts in collapsed state when you log in.
+- **Hotbar Position**: places the Hotbar on the left, in the center or on the right.
+- **Hide Players list**: hides the Players list in the bottom left.
 - **Hide Performance Stats**: hides Performance Stats from Players HUD in the bottom left.
 - **Lower Pause Banner**: moves the Pause Banner from center to the lower 3rd of the screen.
 - `SHIFT+CTRL+X` keybinding (editable in settings) to toggle the visibility of Interface (does not affect opened Applications like Sheets)
+- Keybinding to expand and collapse the Sidebar (no key assigned by default)
 
 ## Future plans
 
 *none currently*
 
-You can **always** check current and up-to-date [planned and requested features here](https://github.com/https://github.com/Foundry-Workshop/forien-ui-tweaks/issues/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement)
+You can **always** check current and up-to-date [planned and requested features here](https://github.com/Foundry-Workshop/forien-ui-tweaks/issues?q=is%3Aopen+is%3Aissue)
 
 *If you have **any** suggestion or idea on new content, features and improvements, hit me up on Discord!*
 

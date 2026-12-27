@@ -23,8 +23,10 @@ export default function render() {
     function toggleHotbar(html, button, expanded) {
       hotbarExpanded = expanded;
       button.classList.remove("fa-bars", "fa-caret-left", "fa-caret-right");
-      button.classList.add(`fa-caret-${expanded ? "left" : "right"}`);
-      button.dataset.tooltip = expanded ? "Collapse" : "Expand";
+      const pointsLeft = expanded === (setting("hotbarPosition") !== "right");
+      button.classList.add(`fa-caret-${pointsLeft ? "left" : "right"}`);
+      button.dataset.tooltip = `APPLICATION.ACTIONS.${expanded ? "Collapse" : "Expand"}`;
+      button.ariaLabel = game.i18n.localize(button.dataset.tooltip);
 
       const bar = html.querySelector("#action-bar");
       const controls = html.querySelector("#hotbar-controls-right");

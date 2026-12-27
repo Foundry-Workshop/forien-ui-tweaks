@@ -7,3 +7,46 @@
     overflow: hidden;
   }
 }
+
+.forien-ui-tweaks-hide-players #players {
+  display: none;
+}
+
+// #hotbar is inside #ui-middle, which takes 60% of the interface width and is scaled from its center.
+// This is the distance from there to the edge of the interface.
+$interface-edge: calc(50% - 83.3333% / var(--ui-scale));
+
+.forien-ui-tweaks-hotbar-left, .forien-ui-tweaks-hotbar-right {
+  #hotbar:not(.min) {
+    transform: none;
+
+    &.md {
+      height: calc(var(--hotbar-size) * 2 + 8px);
+
+      #action-bar:not(.collapsed) {
+        width: calc(var(--hotbar-size) * 5 + 32px);
+      }
+    }
+  }
+}
+
+.forien-ui-tweaks-hotbar-left #hotbar:not(.min) {
+  align-self: flex-start;
+  margin-left: calc(232px + #{$interface-edge});
+}
+
+.forien-ui-tweaks-hotbar-left.forien-ui-tweaks-hide-players #hotbar:not(.min) {
+  margin-left: calc(16px + #{$interface-edge});
+}
+
+.forien-ui-tweaks-hotbar-right {
+  #hotbar:not(.min) {
+    align-self: flex-end;
+    margin-right: calc(380px + #{$interface-edge});
+  }
+
+  // Expanded sidebar with chat notifications next to it
+  &:has(#sidebar-content.expanded):has(#chat-notifications .chat-log:not([hidden])) #hotbar:not(.min) {
+    transform: translateX(calc(-1 * var(--sidebar-width)));
+  }
+}

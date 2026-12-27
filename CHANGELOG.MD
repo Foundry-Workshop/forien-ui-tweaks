@@ -1,4 +1,14 @@
 
+### v0.6.0
+- Added keybinding setting (no key by default) to expand and collapse the Sidebar ([#7](https://github.com/Foundry-Workshop/forien-ui-tweaks/issues/7))
+- Added a new setting that places the Hotbar on the left, in the center or on the right ([#5](https://github.com/Foundry-Workshop/forien-ui-tweaks/issues/5))
+- Added a new setting that hides the Players list ([#5](https://github.com/Foundry-Workshop/forien-ui-tweaks/issues/5))
+- Updated Japanese localization (thanks to [ryotai25](https://github.com/ryotai25))
+- Fixed clearing Max Zoom and Min Zoom having no effect until a reload
+- Fixed Max Zoom and Min Zoom hints giving wrong Foundry defaults
+- Fixed Hotbar toggle button labels not being localized
+- Removed a leftover test keybinding
+
 ### v0.5.0
 - Updated to Foundry v14, which is now the minimum version ([#8](https://github.com/Foundry-Workshop/forien-ui-tweaks/issues/8))
 - Added Placeables to the default tab setting

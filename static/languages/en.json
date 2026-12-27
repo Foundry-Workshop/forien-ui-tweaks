@@ -1,9 +1,16 @@
 {
   "Forien.UITweaks": {
     "LastOpened": "Last Opened Tab",
+    "HotbarPosition": {
+      "Left": "Left",
+      "Center": "Center",
+      "Right": "Right"
+    },
     "KEYBINDINGS": {
       "HideUI.Name": "Toggle Interface Visibility",
-      "HideUI.Hint": "Pressing this button combination will toggle the visibility of the entire Interface. Will not affect any opened Applications (like Sheets)."
+      "HideUI.Hint": "Pressing this button combination will toggle the visibility of the entire Interface. Will not affect any opened Applications (like Sheets).",
+      "ToggleSidebar.Name": "Toggle Sidebar",
+      "ToggleSidebar.Hint": "Pressing this button combination will expand or collapse the Sidebar."
     },
     "SETTINGS": {
       "AutoExpandSidebar.Name": "Auto Expand Sidebar",
@@ -14,14 +21,18 @@
       "CollapsibleHotbar.Hint": "When checked, replaces \"Main Menu\" button with \"Toggle Hotbar\" button that allows Hotbar to be collapsed",
       "HotbarDefaultCollapsed.Name": "Hotbar starts collapsed",
       "HotbarDefaultCollapsed.Hint": "When checked, Hotbar will begin in collapsed state upon login. Requires Collapsible Hotbar setting to be enabled.",
+      "HotbarPosition.Name": "Hotbar Position",
+      "HotbarPosition.Hint": "Select where the Hotbar is placed at the bottom of the screen. Left is next to the Players list, or in the corner when the list is hidden. Right is next to the Sidebar.",
+      "HidePlayers.Name": "Hide Players list",
+      "HidePlayers.Hint": "When checked, the Players list in the bottom left will be hidden, including Performance Stats",
       "HidePerformance.Name": "Hide Performance Stats",
       "HidePerformance.Hint": "When checked, Performance Stats in the Players HUD will be hidden",
       "LowerPauseBanner.Name": "Lower Pause Banner",
       "LowerPauseBanner.Hint": "When checked, Pause Banner will be moved to lower 3rd of the screen, instead being in the middle. Not guaranteed to work well with custom pause from game systems",
       "MaxZoom.Name": "Canvas — Max Zoom",
-      "MaxZoom.Hint": "[World Setting] Maximum Zoom (zoom in) for the Canvas. Foundry's default is 5. Takes effect when changing current Scene.",
+      "MaxZoom.Hint": "[World Setting] Maximum Zoom (zoom in) for the Canvas. This module sets it to 5 by default. When empty, Foundry calculates it from the grid and window size. Takes effect when changing current Scene.",
       "MinZoom.Name": "Canvas — Min Zoom",
-      "MinZoom.Hint": "[World Setting] Minimum Zoom (maximum zoom out) for the Canvas. When empty, Foundry defaults to (1 / maxZoom). Takes effect when changing current Scene."
+      "MinZoom.Hint": "[World Setting] Minimum Zoom (maximum zoom out) for the Canvas. When empty, Foundry calculates it from the Scene and window size. Takes effect when changing current Scene."
     }
   }
 }

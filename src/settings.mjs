@@ -40,6 +40,13 @@ const KEYBINDINGS = {
       document.querySelector("#interface").classList.toggle("hidden");
     },
   },
+  toggleSidebar: {
+    key: "toggleSidebar",
+    label: "ToggleSidebar",
+    onDown: () => {
+      ui.sidebar.toggleExpanded();
+    },
+  },
 };
 
 export const SETTINGS = {
@@ -76,6 +83,31 @@ export const SETTINGS = {
     config: true,
     default: false,
     type: Boolean,
+  },
+  hotbarPosition: {
+    key: "hotbarPosition",
+    label: "HotbarPosition",
+    scope: "client",
+    config: true,
+    default: "center",
+    type: String,
+    choices: {
+      left: "Forien.UITweaks.HotbarPosition.Left",
+      center: "Forien.UITweaks.HotbarPosition.Center",
+      right: "Forien.UITweaks.HotbarPosition.Right",
+    },
+    requiresReload: true,
+  },
+  hidePlayers: {
+    key: "hidePlayers",
+    label: "HidePlayers",
+    scope: "client",
+    config: true,
+    default: false,
+    type: Boolean,
+    onChange: (value) => {
+      document.body.classList.toggle(`${CON.ID}-hide-players`, value);
+    },
   },
   hidePerformance: {
     key: "hidePerformance",
@@ -115,7 +147,7 @@ export const SETTINGS = {
     default: 5,
     type: Number,
     onChange: (value) => {
-      if (value > 0) CONFIG.Canvas.maxZoom = value;
+      CONFIG.Canvas.maxZoom = value > 0 ? value : undefined;
     },
   },
   minZoom: {
@@ -126,7 +158,7 @@ export const SETTINGS = {
     default: undefined,
     type: Number,
     onChange: (value) => {
-      if (value > 0) CONFIG.Canvas.minZoom = value;
+      CONFIG.Canvas.minZoom = value > 0 ? value : undefined;
     },
   },
   lastOpened: {
@@ -152,7 +184,6 @@ export function registerSettings() {
       hint: `${CON.I18N_PREFIX}.KEYBINDINGS.${keybind.label}.Hint`,
     }));
   }
-  game.keybindings.register(CON.ID, "test", {name: "hint will be duplicated", hint: "test"});
 }
 
 export function setting(setting) {
