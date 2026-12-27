@@ -13,14 +13,15 @@ export default function render() {
     }
   });
 
+  let hotbarExpanded;
+
   Hooks.on("renderHotbar", (hotbar, html, context, options) => {
     if (!setting("collapsibleHotbar")) return;
-    let expanded;
 
-    if (options.isFirstRender) expanded = !setting("hotbarDefaultCollapsed");
-    else expanded = !html.querySelector("#action-bar").classList.contains("collapsed");
+    if (options.isFirstRender) hotbarExpanded = !setting("hotbarDefaultCollapsed");
 
     function toggleHotbar(html, button, expanded) {
+      hotbarExpanded = expanded;
       button.classList.remove("fa-bars", "fa-caret-left", "fa-caret-right");
       button.classList.add(`fa-caret-${expanded ? "left" : "right"}`);
       button.dataset.tooltip = expanded ? "Collapse" : "Expand";
@@ -39,11 +40,10 @@ export default function render() {
 
     const button = html.querySelector("[data-action='menu']");
     button.dataset.action = "toggleHotbar";
-    toggleHotbar(html, button, expanded);
+    toggleHotbar(html, button, hotbarExpanded);
 
     button.addEventListener("click", () => {
-      const expanded = button.classList.contains("fa-caret-left");
-      toggleHotbar(html, button, !expanded);
+      toggleHotbar(html, button, !hotbarExpanded);
     });
   });
 

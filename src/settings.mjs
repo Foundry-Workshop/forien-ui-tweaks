@@ -5,6 +5,7 @@ function tabChoices() {
     chat: foundry.documents.ChatMessage.metadata.labelPlural,
     combat: foundry.documents.Combat.metadata.labelPlural,
     scenes: foundry.documents.Scene.metadata.labelPlural,
+    ...("placeables" in CONFIG.ui.sidebar.TABS && {placeables: "SIDEBAR.TabPlaceables"}),
     actors: foundry.documents.Actor.metadata.labelPlural,
     items: foundry.documents.Item.metadata.labelPlural,
     journal: "SIDEBAR.TabJournal",
@@ -103,7 +104,7 @@ export const SETTINGS = {
       if (value)
         pauseBanner.style.top = "calc(72vh - 100px)";
       else
-        delete pauseBanner.style.top;
+        pauseBanner.style.top = "";
     },
   },
   maxZoom: {
