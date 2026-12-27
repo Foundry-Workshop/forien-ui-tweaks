@@ -8,7 +8,7 @@
 [![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/foundryworkshop)
 [![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/forien)
 
-Forien's UI Tweaks is a collection of HUD and UI tweaks for Foundry v13.
+Forien's UI Tweaks is a collection of HUD and UI tweaks for Foundry v14.
 
 ## Features
 ### Global Features

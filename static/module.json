@@ -1,7 +1,7 @@
 {
   "id": "forien-ui-tweaks",
   "title": "Forien's UI Tweaks",
-  "description": "Collection of UI and HUD tweaks to make interface more customizable in Foundry v13",
+  "description": "Collection of UI and HUD tweaks to make interface more customizable in Foundry v14",
   "authors": [
     {
       "name": "Forien",
@@ -17,8 +17,8 @@
   "bugs": "<<autoreplaced>>",
   "version": "<<autoreplaced>>",
   "compatibility": {
-    "minimum": "13",
-    "verified": "13.342"
+    "minimum": "14",
+    "verified": "14.369"
   },
   "languages": [
     {

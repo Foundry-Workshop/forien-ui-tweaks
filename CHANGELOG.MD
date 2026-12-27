@@ -1,4 +1,10 @@
 
+### v0.5.0
+- Updated to Foundry v14, which is now the minimum version ([#8](https://github.com/Foundry-Workshop/forien-ui-tweaks/issues/8))
+- Added Placeables to the default tab setting
+- Fixed collapsed Hotbar expanding when changing pages or macros
+- Fixed Pause Banner staying lowered after turning the setting off
+
 ### v0.4.0
 - Added a new option to the default tab setting that opens the last used selected tab ([#3](https://github.com/Foundry-Workshop/forien-ui-tweaks/issues/3)) 
 
